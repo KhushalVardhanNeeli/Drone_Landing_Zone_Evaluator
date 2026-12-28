@@ -22,3 +22,5 @@ The last two arguments are the target's horizontal and vertical pixel coordinate
 ## Coursework
 
 CS F407 Artificial Intelligence, Assignment II. The [related mapping implementation](https://github.com/KhushalVardhanNeeli/drone-landing-zone-mapping) groups its source under `src/` and uses different relative data paths.
+
+The evaluator uses Python, PyTorch, OpenCV and MiDaS. The CS F407 team included Anurag Padhy (lead), Khushal Vardhan Neeli and Harshit Verma.
