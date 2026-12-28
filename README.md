@@ -17,7 +17,7 @@ python main.py path/to/aerial-image.jpg 400 300
 
 The last two arguments are the target's horizontal and vertical pixel coordinates. To train your own checkpoint, extract the [TU Graz dataset](https://cloud.tugraz.at/index.php/s/csxYfaKmie6LyqA) so `training_set/images` and `training_set/gt/semantic/label_images` exist, review the paths in [train.py](train.py), then run `python split_data.py` and `python train.py`.
 
-![Example landing-zone analysis](https://github.com/user-attachments/assets/e61a8067-b5d3-4037-baf0-57cbece2f4e0)
+![Example landing-zone analysis](https://raw.githubusercontent.com/KhushalVardhanNeeli/khushalvardhanneeli.github.io/main/Portfolio/assets/projects/evaluator-analysis.png)
 
 ## Coursework
 
